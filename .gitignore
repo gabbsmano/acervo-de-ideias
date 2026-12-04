@@ -1,0 +1,13 @@
+node_modules/
+dados/
+bin/
+.node/
+.env
+.env.*
+!.env.example
+.vercel
+*cookies*.txt
+.caixa
+*.db
+*.tar.gz
+.gh/

@@ -1,0 +1,32 @@
+{
+  "name": "acervo-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot de Telegram que guarda links de vídeos, analisa, organiza em pastas e sugere usos",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/index.ts",
+    "testar-link": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/testar-link.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.ts\" \"site/test/*.test.js\"",
+    "site-local": "node site/dev.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~5.9"
+  },
+  "optionalDependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "overrides": {
+    "onnxruntime-node": "1.23.2"
+  }
+}
